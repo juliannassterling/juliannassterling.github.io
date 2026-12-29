@@ -1,7 +1,7 @@
 ---
 title: "Shifting Dynamics in Bank Funding of NBFIs: The Rise of Credit Lines"
 collection: talks
-type: "Talk"
+type: "Poster presentation"
 permalink: /talks/NBFI-SOGE
 venue: "2025 Society of Government Economists Annual Conference"
 date: 2025-04-04

@@ -1,0 +1,48 @@
+/* ==========================================================================
+   COMPACT LAYOUT
+   Sizes the menu pages so they fit on a laptop screen without scrolling.
+   To make the text larger or smaller, change the font-size on the next lines.
+   ========================================================================== */
+
+@media screen and (min-width: 925px) {
+  html { font-size: 14px; }
+
+  #main { max-width: 1280px; margin-top: 1em; }
+
+  .page__title { margin-bottom: 0.4em; font-size: 1.6em; }
+
+  .archive, .page { padding-right: 0; }
+
+  .archive {
+    margin-bottom: 0;
+
+    p, .archive__item-excerpt { margin: 0 0 0.3em; }
+    .archive__item-excerpt, .archive__item-excerpt p { font-size: 1em; line-height: 1.45; }
+
+    > h2 { margin: 0.6em 0 0.2em; font-size: 1.15em; }
+    > hr { margin: 0 0 0.5em; }
+  }
+
+  .list__item .archive__item { margin: 0 0 0.9em; line-height: 1.45; }
+
+  .archive__item-title { margin: 0 0 0.2em; font-size: 1.05em; }
+
+  .page__inner-wrap .page__content { line-height: 1.55; }
+
+  .sidebar p, .sidebar li { font-size: 0.85em; }
+
+  .page__footer {
+    margin-top: 1em;
+
+    footer { margin-top: 0; padding: 0.5em 1em; }
+    br { display: none; }
+  }
+}
+
+/* Shorter laptop screens */
+@media screen and (min-width: 925px) and (max-height: 720px) {
+  html { font-size: 13px; }
+
+  .list__item .archive__item { margin-bottom: 0.7em; line-height: 1.4; }
+  .archive .archive__item-excerpt, .archive .archive__item-excerpt p { line-height: 1.4; }
+}

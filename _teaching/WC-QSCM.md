@@ -9,4 +9,4 @@ location: "Maryland, USA"
 ---
 
 Tutor to the following courses:
-Calculus (I-II)
+Calculus (I-III)

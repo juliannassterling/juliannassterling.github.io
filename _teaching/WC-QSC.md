@@ -9,7 +9,7 @@ location: "Maryland, USA"
 ---
 
 Tutor to the following courses:
-Microeconomics (Levels I-II)
-Macroeconomics (Levels I-II)
+Microeconomics (Levels I-II),
+Macroeconomics (Levels I-II),
 Econometrics (Levels I-II)
 
