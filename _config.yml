@@ -12,7 +12,7 @@ site_theme               : "air" # The available themes options are "default", "
 title                    : "Julianna Sterling"
 title_separator          : "-"
 name                     : &name "Julianna Sterling"
-description              : &description "Economist and researcher focused on bank regulation, financial stability, and energy markets. MSc Economics candidate at Sciences Po; formerly at the Federal Reserve Board."
+description              : &description "Economist working on trade, international economics, and banking and financial regulation. Master's student at Sciences Po; formerly at the Federal Reserve Board."
 url                      : https://juliannassterling.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,11 +26,11 @@ author:
   avatar           : "profile.png"
   name             : "Julianna Sterling"
   pronouns         : # example: "she/her"
-  bio              : "Economist working on trade, bank regulation, financial stability, and energy markets"
+  bio              : "Economist working on trade, international economics, and banking and financial regulation"
   location         : "Paris, France"
   employer         : "Sciences Po"
   uri              : # URL
-  email            : "julianna.sterling@sciencespoX.Xfr"
+  email            : "julianna.sterling@gmail.com"
 
   # Academic websites
   academia         : # URL
@@ -88,6 +88,8 @@ publication_category:
     title: 'Books'
   manuscripts:
     title: 'Research Papers'
+  theses:
+    title: 'Undergraduate Thesis'
   conferences:
     title: 'Conference Presentations'
 
@@ -144,7 +146,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : og-image.png   # Social media default site image (lives in /images/)
-og_description           : "Julianna Sterling - economist and researcher on trade, bank regulation, financial stability, and energy markets."
+og_description           : "Julianna Sterling - economist working on trade, international economics, and banking and financial regulation."
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
