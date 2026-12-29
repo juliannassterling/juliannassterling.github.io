@@ -19,3 +19,4 @@ main:
     
   - title: "CV"
     url: /files/Sterling_Julianna_CV.pdf
+    new_tab: true

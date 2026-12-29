@@ -4,6 +4,15 @@
    To make the text larger or smaller, change the font-size on the next lines.
    ========================================================================== */
 
+.citation { margin: 0.8em 0 0.3em; }
+
+.talk-poster {
+  display: block;
+  width: 100%;
+  height: 60vh;
+  border: 1px solid #ccc;
+}
+
 @media screen and (min-width: 925px) {
   html { font-size: 14px; }
 
@@ -17,15 +26,22 @@
     margin-bottom: 0;
 
     p, .archive__item-excerpt { margin: 0 0 0.3em; }
+    .citation { margin: 0.7em 0 0.2em; }
     .archive__item-excerpt, .archive__item-excerpt p { font-size: 1em; line-height: 1.45; }
 
     > h2 { margin: 0.6em 0 0.2em; font-size: 1.15em; }
     > hr { margin: 0 0 0.5em; }
   }
 
-  .list__item .archive__item { margin: 0 0 0.9em; line-height: 1.45; }
+  .list__item .archive__item { margin: 0 0 1.5em; line-height: 1.45; }
+
+  .list__item:last-child .archive__item { margin-bottom: 0; }
 
   .archive__item-title { margin: 0 0 0.2em; font-size: 1.05em; }
+
+  /* The poster fills the space left under the talk details */
+  .talk-poster { height: calc(100vh - 18.6rem); margin-top: 0.5em; }
+  .talk-poster-link { display: none; }
 
   .page__inner-wrap .page__content { line-height: 1.55; }
 
@@ -43,6 +59,18 @@
 @media screen and (min-width: 925px) and (max-height: 720px) {
   html { font-size: 13px; }
 
-  .list__item .archive__item { margin-bottom: 0.7em; line-height: 1.4; }
+  .list__item .archive__item { margin-bottom: 1.3em; line-height: 1.4; }
   .archive .archive__item-excerpt, .archive .archive__item-excerpt p { line-height: 1.4; }
+}
+
+/* Very short laptop screens */
+@media screen and (min-width: 925px) and (max-height: 630px),
+       screen and (min-width: 925px) and (max-width: 1150px) and (max-height: 720px) {
+  html { font-size: 12.5px; }
+
+  #main { margin-top: 0.5em; }
+
+  .list__item .archive__item { margin-bottom: 1.1em; line-height: 1.35; }
+  .archive .archive__item-excerpt, .archive .archive__item-excerpt p { line-height: 1.35; }
+  .archive .citation { margin: 0.6em 0 0.1em; }
 }
